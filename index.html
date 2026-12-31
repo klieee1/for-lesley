@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Lesleyy </title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', sans-serif; }
+  body {
+    background: #ffeef5;
+    background-image: radial-gradient(#ffc0d9 1.5px, transparent 1.5px);
+    background-size: 28px 28px;
+    min-height:100vh;
+    display:flex; align-items:center; justify-content:center;
+    padding:20px;
+    overflow-x:hidden;
+  }
+  .card {
+    background:white;
+    width:100%; max-width:420px;
+    border-radius:28px;
+    padding:28px 24px 32px;
+    text-align:center;
+    box-shadow: 0 15px 40px rgba(255,105,180,0.25);
+    border: 3px solid #ffc0d9;
+    position:relative;
+    animation: pop 0.8s ease;
+  }
+  @keyframes pop { from { transform:scale(0.9); opacity:0; } to { transform:scale(1); opacity:1; } }
+  .top { font-size:13px; letter-spacing:3px; color:#ff6fae; font-weight:700; text-transform:uppercase; }
+  h1 { font-size:28px; color:#ff4d94; margin:8px 0 4px; }
+  .subtitle { color:#888; font-size:14px; margin-bottom:18px; }
+
+  .photo-frame {
+    width:100%; height:300px;
+    border-radius:20px;
+    overflow:hidden;
+    border:4px solid #ffe0ee;
+    background:#fff0f6;
+    position:relative;
+  }
+  .photo-frame img { width:100%; height:100%; object-fit:cover; }
+  .heart-badge {
+    position:absolute; bottom:12px; right:12px;
+    background:#ff4d94; color:white;
+    width:42px; height:42px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    font-size:20px; box-shadow:0 5px 15px rgba(0,0,0,0.2);
+  }
+  .message {
+    background:#fff5f9;
+    border-radius:16px;
+    padding:18px;
+    margin:18px 0;
+    color:#444;
+    font-size:16px;
+    line-height:1.6;
+    text-align:left;
+    border:1px dashed #ffb3d1;
+  }
+  .message b { color:#ff4d94; }
+  button {
+    width:100%;
+    background:#ff4d94;
+    color:white; border:none;
+    padding:14px; border-radius:50px;
+    font-size:16px; font-weight:700;
+    cursor:pointer;
+    box-shadow:0 8px 20px rgba(255,77,148,0.35);
+  }
+  button:active { transform:scale(0.97); }
+  #secret {
+    display:none;
+    margin-top:16px;
+    background:#ff4d94; color:white;
+    padding:14px; border-radius:16px;
+    font-size:15px; line-height:1.5;
+    animation: pop 0.5s ease;
+  }
+  .footer { margin-top:16px; font-size:12px; color:#aaa; }
+  .floating { position:fixed; top:-20px; animation:fall linear forwards; pointer-events:none; z-index:99; }
+  @keyframes fall { to { transform: translateY(110vh) rotate(360deg); opacity:0; } }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="top"> For my injeolmi </div>
+  <h1> Hii babyy </h1>
+  <p class="subtitle">I made this just for you</p>
+
+ 
+
+  <!-- PALITAN MO YUNG MESSAGE DITO -->
+  <div class="message">
+    Hi love, <br><br>
+      I dontt even know where to start becuz evry time I try to write somethn for u, my mind js goes blank not bcuz i hv nothin to say, but bcuz i have too
+      much to say and i dont kow how to put it all into words.  <br><br>
+      
+      First, u have this way making me feel calm and nervous at the same time, calm bcuz kasama kita and kinakabahan cz u still give me 
+      butterflies hehe, and i really love that feeling, i dont wnt it to ever gp away :c <br><br>
+      
+      I dont wnt to rush us, i dont want to pressure u into anything, i js wnt u to know that im here, im not going anywehre, 
+      i want to keep choosing u, EVERY DAY <br><br>
+      
+      You mean Everything to me, u are my favorite part of everyday, and i hope i get to spend all my time with you. <br><br>
+       
+      last night keeps replying in my head, i really love it the way u kiss me arghh nag mmelt ako, i cant sleep properly bcz i keep thinking
+      about our kiss, about how soft it was, how it felt like everything stopped gor a second and for thet one moment, it was just us, no noise,
+      no fear, js the two of us. and if im being honest i didnt want that moment to end. <br><br>
+      
+      I dont think u really understand how much i lovee uuu, and i dont think i can ever  explain it perfectly, but im going to try becuz
+      u deserve to know. I love u more than i loved anyone before u, more thn i thought i was capable of loving some1,  the way i check my cp  hoping na ekaw eon
+       its in the way na i smile like and idiot when i see ur name pop up, its the way my whole day gets better, js becuz u said "goodmorning" to mee. 
+
+       I really really really reallyy like youu babyy, thankyouu sa lahatt mahall na mahall kitaa always <br><br>
+      
+      sorry sa mga wrong grammars, im tryingg:C <br><br>
+      
+      <br><br>
+        - ryder37
+  </div>
+
+  <button onclick="showLove()">Click, to make out 🫣</button>
+
+  <div id="secret">
+    ayun pinindot nga, mamaya ka sakin<br>
+    I loveee youuuuu sooooo muchhhhh. 
+    
+    
+    sorry hindi masyadong mahaba, rush toh eh HAHAHAHA
+  </div>
+
+  <div class="footer">Made with love, for you only</div>
+</div>
+
+<script>
+  function showLove(){
+    document.getElementById('secret').style.display = 'block';
+    for(let i=0;i<30;i++){ createHeart(); }
+  }
+  function createHeart(){
+    const h = document.createElement('div');
+    h.className = 'floating';
+    h.innerHTML = ['💗','💖','💘','🌸','✨'][Math.floor(Math.random()*5)];
+    h.style.left = Math.random()*100 + 'vw';
+    h.style.fontSize = (18 + Math.random()*20) + 'px';
+    h.style.animationDuration = (2 + Math.random()*2) + 's';
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(), 4000);
+  }
+  setInterval(createHeart, 1200);
+</script>
+
+</body>
+</html>
